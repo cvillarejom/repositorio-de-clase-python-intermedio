@@ -4,7 +4,7 @@ from models import Libro, Musica, Pelicula
 
 
 class Gestor:
-    TIPOS_MULLTIMEDIA = {
+    TIPOS_MULTIMEDIA = {
         "libros": Libro,
         "musica": Musica,
         "peliculas": Pelicula,
@@ -15,7 +15,7 @@ class Gestor:
         self.carpeta.mkdir(exist_ok=True, parents=True)
 
         self.elementos = {
-            tipo: [] for tipo in self.TIPOS_MULLTIMEDIA
+            tipo: [] for tipo in self.TIPOS_MULTIMEDIA
         }
 
         self.cargar()
@@ -84,7 +84,7 @@ class Gestor:
             )
 
     def cargar(self):
-        for tipo, clase in self.TIPOS_MULLTIMEDIA.items():
+        for tipo, clase in self.TIPOS_MULTIMEDIA.items():
             ruta = self.carpeta / f"{tipo}.json"
 
             if ruta.exists():
