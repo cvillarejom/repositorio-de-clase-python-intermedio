@@ -31,7 +31,7 @@ class Interfaz:
         campo = self.campos[tipo]
         valor = input(f"{campo.capitalize()}: ")
 
-        clase = self.gestor.TIPOS[tipo]
+        clase = self.gestor.TIPOS_MULTIMEDIA[tipo]
         elemento = clase(titulo, anio, valor)
 
         if self.gestor.anadir(tipo, elemento):
